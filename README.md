@@ -27,7 +27,14 @@ ShopEase is a responsive e-commerce web application built using HTML, CSS, and J
 
 ## 📸 Project Preview
 
-Add screenshots of the project here.
+### Homepage
+![ShopEase Homepage](screenshots/home_page.png)
+
+### Products
+![ShopEase Products](screenshots/products_default_features.png)
+
+### Shopping Cart
+![ShopEase Cart](screenshots/cart.png)
 
 ## 🔮 Future Improvements
 
